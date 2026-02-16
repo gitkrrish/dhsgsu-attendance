@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Dr. Hari Singh Gour University</title>
+    <link rel="icon" type="image/png" href="Assets/dhsgsu-logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Split Layout -->
+        <div class="split-layout">
+            <!-- Left: Hero Section -->
+            <div class="hero-section">
+                <div class="hero-bg-overlay"></div>
+                <div class="hero-content">
+                    <div class="uni-badge">
+                        <img src="Assets/dhsgsu-logo.png" alt="University Logo">
+                    </div>
+                    <h1>Student Attendance <br>Portal</h1>
+                    <p>Department of Computer Science & Applications</p>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fa-solid fa-network-wired"></i>
+                            <div>
+                                <h4>Centralised System</h4>
+                                <span>Unified Attendance Record</span>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fa-solid fa-satellite-dish"></i>
+                            <div>
+                                <h4>Live Tracking</h4>
+                                <span>Real-time Updates</span>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fa-solid fa-file-shield"></i>
+                            <div>
+                                <h4>Secure Database</h4>
+                                <span>Encrypted Student Data</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Form Section -->
+            <div class="form-section">
+                <div class="form-container">
+                    <div class="mobile-branding">
+                        <img src="Assets/dhsgsu-logo.png" alt="Logo">
+                        <h3>DHSGSU Portal</h3>
+                    </div>
+
+                    <div class="form-header">
+                        <h2>Mark Attendance</h2>
+                        <p>Enter your credentials to proceed</p>
+                    </div>
+
+                    <form id="attendance-form">
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <div class="input-box">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" id="student-name" placeholder="Ex. Rahul Kumar" required>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Roll Number</label>
+                            <div class="input-box">
+                                <i class="fa-regular fa-id-card"></i>
+                                <input type="text" id="roll-no" placeholder="Ex. Y2128001" required>
+                            </div>
+                        </div>
+
+                        <!-- Custom Dropdowns -->
+                        <div class="row">
+                            <div class="input-group">
+                                <label>Stream</label>
+                                <!-- Native Select (Hidden but functional) -->
+                                <select id="stream" required>
+                                    <option value="" disabled selected>Select</option>
+                                    <option value="BCA">BCA</option>
+                                    <option value="MCA">MCA</option>
+                                    <option value="MSC_AI">M.Sc (AI)</option>
+                                </select>
+                                <!-- Custom UI appended here by JS -->
+                            </div>
+
+                            <div class="input-group">
+                                <label>Semester</label>
+                                <select id="semester" required disabled>
+                                    <option value="" disabled selected>Sem</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <p style="text-align: center; color: var(--text-muted); margin-bottom: 1rem;">
+                            Click submit to mark your attendance for today
+                        </p>
+
+                        <button type="submit" id="submit-btn">
+                            <span class="btn-text">Submit Attendance</span>
+                            <div class="loader"></div>
+                        </button>
+
+                    </form>
+
+                    <div class="security-note">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Secure Connection • DHSGSU IT Cell
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prank Overlay -->
+        <div id="prank-container" class="hidden">
+            <div class="overlay-backdrop"></div>
+            <div class="prank-card">
+                <div class="alert-icon">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+                <h1>HA LAGA LE ATTENDANCE</h1>
+                <p>DONT TAKE IT SERIOUSLY, Made for fun!!!</p>
+
+                <div class="media-container">
+                    <!-- Added preload="auto" to ensure it's ready when shown -->
+                    <video id="prank-video" style="width: 100%; border-radius: 8px;" autoplay loop preload="auto"
+                        playsinline>
+                        <source src="Assets/prank.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <h2 class="prank-text"> By BCA 2nd SEM </h2>
+                <p style="font-size: 0.8rem; color: #9ca3af; margin-top: 5px; opacity: 0.8; font-weight: 400;">- Krrish
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
