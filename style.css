@@ -553,20 +553,42 @@ button:disabled {
 
     /* Prank Overlay Mobile */
     .prank-card {
-        padding: 1.5rem;
-        width: 95%;
-    }
-
-    .prank-text {
-        font-size: 1.8rem;
-    }
-
-    .alert-icon {
-        font-size: 3rem;
+        padding: 1.5rem 1rem;
+        width: 90%;
+        max-height: 90vh;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
     }
 
     .prank-card h1 {
+        font-size: 1.4rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .prank-card p {
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+    }
+
+    .alert-icon {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .media-container {
+        margin: 0.5rem 0 1rem 0;
+        border-width: 3px;
+    }
+
+    .prank-text {
         font-size: 1.5rem;
+        margin-top: 0.5rem;
+    }
+
+    .share-toggle-btn {
+        margin-top: 1rem;
+        padding: 0.8rem;
     }
 }
 
