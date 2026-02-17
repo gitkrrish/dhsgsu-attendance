@@ -408,12 +408,7 @@ button:disabled {
     border: 4px solid #ffffff;
 }
 
-.alert-icon {
-    font-size: 3.5rem;
-    color: #ef4444;
-    margin-bottom: 0.5rem;
-    animation: pulse 0.5s infinite;
-}
+/* removed alert-icon */
 
 .prank-card h1 {
     color: #ef4444;
